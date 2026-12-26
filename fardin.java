@@ -15,14 +15,12 @@ public class ArrayInsertDelete {
 
         System.out.print("Enter value: ");
         int value = sc.nextInt();
-
         for (int i = n; i >= pos; i--) {
             a[i] = a[i - 1];
         }
         a[pos - 1] = value;
         n++;
         System.out.println("After Insertion:");
-
         for (int i = 0; i < n; i++) {
             System.out.print(a[i] + " ");
         }
@@ -39,6 +37,7 @@ public class ArrayInsertDelete {
         for (int i = 0; i < n; i++) {
             System.out.print(a[i] + " ");
         }
+
         sc.close();
     }
 }
